@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-SITE-URL.example/</loc></url>
+  <url><loc>https://YOUR-SITE-URL.example/services.html</loc></url>
+  <url><loc>https://YOUR-SITE-URL.example/about.html</loc></url>
+  <url><loc>https://YOUR-SITE-URL.example/contact.html</loc></url>
+  <url><loc>https://YOUR-SITE-URL.example/blog.html</loc></url>
+  <url><loc>https://YOUR-SITE-URL.example/guides/choose-influencers.html</loc></url>
+  <url><loc>https://YOUR-SITE-URL.example/guides/influencer-outreach.html</loc></url>
+  <url><loc>https://YOUR-SITE-URL.example/guides/influencer-campaign-metrics.html</loc></url>
+</urlset>
